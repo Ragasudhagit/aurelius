@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>AURELIUS EXECUTIVE | Master the Art of Strategic Growth</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "outline": "#747878",
+                    "surface-container-lowest": "#ffffff",
+                    "on-surface-variant": "#444748",
+                    "on-primary-fixed": "#1c1b1b",
+                    "surface-container-low": "#f5f3ee",
+                    "surface-dim": "#dbdad5",
+                    "on-secondary-container": "#785a1a",
+                    "surface-container-high": "#eae8e3",
+                    "error": "#ba1a1a",
+                    "tertiary": "#000000",
+                    "on-primary-container": "#858383",
+                    "on-background": "#1b1c19",
+                    "on-tertiary-fixed-variant": "#514535",
+                    "secondary-container": "#fed488",
+                    "on-secondary-fixed": "#261900",
+                    "primary": "#000000",
+                    "tertiary-container": "#241a0d",
+                    "surface-variant": "#e4e2dd",
+                    "secondary-fixed": "#ffdea5",
+                    "primary-fixed-dim": "#c8c6c5",
+                    "tertiary-fixed-dim": "#d6c3b0",
+                    "primary-container": "#1c1b1b",
+                    "on-error": "#ffffff",
+                    "surface": "#fbf9f4",
+                    "on-primary": "#ffffff",
+                    "inverse-on-surface": "#f2f1ec",
+                    "on-tertiary": "#ffffff",
+                    "outline-variant": "#c4c7c7",
+                    "on-surface": "#1b1c19",
+                    "secondary-fixed-dim": "#e9c176",
+                    "on-secondary-fixed-variant": "#5d4201",
+                    "on-tertiary-fixed": "#241a0d",
+                    "inverse-surface": "#30312e",
+                    "on-error-container": "#93000a",
+                    "error-container": "#ffdad6",
+                    "primary-fixed": "#e5e2e1",
+                    "secondary": "#775a19",
+                    "background": "#fbf9f4",
+                    "surface-tint": "#5f5e5e",
+                    "on-primary-fixed-variant": "#474746",
+                    "surface-bright": "#fbf9f4",
+                    "surface-container-highest": "#e4e2dd",
+                    "surface-container": "#f0eee9",
+                    "tertiary-fixed": "#f3dfcb",
+                    "inverse-primary": "#c8c6c5",
+                    "on-secondary": "#ffffff",
+                    "on-tertiary-container": "#91816f"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "gutter": "32px",
+                    "margin-desktop": "64px",
+                    "unit": "8px",
+                    "section-gap": "160px",
+                    "margin-mobile": "24px",
+                    "container-max": "1280px"
+            },
+            "fontFamily": {
+                    "display-lg": ["Playfair Display"],
+                    "headline-lg-mobile": ["Playfair Display"],
+                    "headline-lg": ["Playfair Display"],
+                    "quote": ["Playfair Display"],
+                    "headline-md": ["Playfair Display"],
+                    "label-caps": ["Inter"],
+                    "body-md": ["Inter"],
+                    "body-lg": ["Inter"],
+                    "display-lg-mobile": ["Playfair Display"]
+            },
+            "fontSize": {
+                    "display-lg": ["72px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "headline-lg-mobile": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                    "headline-lg": ["56px", {"lineHeight": "1.1", "fontWeight": "600"}],
+                    "quote": ["32px", {"lineHeight": "1.5"}],
+                    "headline-md": ["40px", {"lineHeight": "1.2", "fontWeight": "500"}],
+                    "label-caps": ["12px", {"lineHeight": "1.5", "letterSpacing": "0.12em", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "1.7", "fontWeight": "400"}],
+                    "body-lg": ["20px", {"lineHeight": "1.8", "letterSpacing": "-0.01em", "fontWeight": "400"}],
+                    "display-lg-mobile": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.01em", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .reveal {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: all 1.2s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .gold-underline {
+            position: relative;
+        }
+        .gold-underline::after {
+            content: '';
+            position: absolute;
+            bottom: -6px;
+            left: 0;
+            width: 0;
+            height: 1.5px;
+            background-color: #775a19;
+            transition: width 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .gold-underline:hover::after {
+            width: 100%;
+        }
+        .glass-panel {
+            background: rgba(251, 249, 244, 0.7);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+        .magnetic-btn {
+            transition: transform 0.3s cubic-bezier(0.23, 1, 0.32, 1), box-shadow 0.3s ease;
+        }
+        .magnetic-btn:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        }
+        .bento-card {
+            transition: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .bento-card:hover {
+            transform: scale(1.02);
+            border-color: #775a19;
+        }
+        .nav-item {
+            position: relative;
+        }
+        .nav-item::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 50%;
+            width: 0;
+            height: 1px;
+            background: #775a19;
+            transition: all 0.3s ease;
+            transform: translateX(-50%);
+        }
+        .nav-item:hover::after {
+            width: 100%;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md selection:bg-secondary-fixed selection:text-on-secondary-fixed">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 transition-all duration-500 bg-transparent" id="main-nav">
+<div class="flex justify-between items-center max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-8 transition-all duration-500" id="nav-inner">
+<a class="font-headline-md text-2xl font-bold tracking-tighter text-primary" href="#">AURELIUS</a>
+<div class="hidden md:flex gap-10 items-center">
+<a class="nav-item font-label-caps text-label-caps text-on-surface-variant hover:text-secondary transition-colors" href="#philosophy">Philosophy</a>
+<a class="nav-item font-label-caps text-label-caps text-on-surface-variant hover:text-secondary transition-colors" href="#services">Strategic Edge</a>
+<a class="nav-item font-label-caps text-label-caps text-on-surface-variant hover:text-secondary transition-colors" href="#framework">Framework</a>
+<a class="nav-item font-label-caps text-label-caps text-on-surface-variant hover:text-secondary transition-colors" href="#journal">Journal</a>
+<button class="bg-primary text-on-primary px-8 py-3 font-label-caps text-[11px] hover:bg-secondary transition-all active:scale-95">Book a Call</button>
+</div>
+<button class="md:hidden text-primary">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</nav>
+<main class="overflow-x-hidden">
+<!-- Hero Section -->
+<section class="relative min-h-screen flex items-center pt-20 overflow-hidden">
+<div class="absolute inset-0 z-0 scale-105 transition-transform duration-[10s] ease-out hover:scale-100">
+<img alt="High-end executive boardroom in Sydney at sunrise overlooking Harbour Bridge" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD-tC6J9454iTbV1Ons5Y_c4Lbt7KqiHrwBN6F8Apaptr36aG0zmugYOTBfzRJ32tGmR6OyJ-YFiLsTp00WBeRVix-fX65bjyglndBrYwZtZ1VuKHF-CL1fuA0kSqXf-stamhMlAQHCoMdx9iQtBfPc0skn31-YhGTxQvWNcUogImUIRycCslFTeME1DIxRnF0uahNh_uqiYvga8RNc9L68dpp5Mxoi80IGNR5bNY0QsxOJy4cp5Sq-g3_uZfqRPXa27jSJAyLurQ"/>
+<div class="absolute inset-0 bg-gradient-to-r from-background/90 via-background/40 to-transparent"></div>
+</div>
+<div class="relative z-10 max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop w-full">
+<div class="max-w-3xl reveal">
+<div class="glass-panel p-8 md:p-16 inline-block rounded-lg shadow-2xl">
+<span class="font-label-caps text-label-caps text-secondary mb-6 block uppercase tracking-[0.3em]">Bespoke Strategic Advisory</span>
+<h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-primary mb-8 leading-tight">
+                        Master the Art of <br/><span class="italic font-medium text-secondary">Strategic</span> Growth
+                    </h1>
+<p class="font-body-lg text-on-surface-variant mb-12 max-w-xl">
+                        Elite advisory for founders and executives ready to lead with absolute clarity and scale with confidence in the Australian market.
+                    </p>
+<div class="flex flex-col sm:flex-row gap-6">
+<button class="magnetic-btn bg-primary text-on-primary px-10 py-5 font-label-caps text-label-caps hover:bg-secondary transition-all">Book Your Strategy Call</button>
+<button class="magnetic-btn border border-primary/20 text-primary px-10 py-5 font-label-caps text-label-caps hover:bg-surface transition-all">Explore Philosophy</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Credibility Strip -->
+<section class="bg-surface py-16 border-b border-outline/10">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="flex flex-col md:flex-row justify-between items-center gap-12">
+<p class="font-label-caps text-[11px] tracking-[0.2em] text-on-surface-variant/70 uppercase">Trusted by leaders at ASX firms &amp; global innovators</p>
+<div class="flex flex-wrap justify-center gap-12 md:gap-20">
+<div class="text-center group">
+<span class="block font-headline-md text-3xl text-primary transition-transform group-hover:-translate-y-1">15+</span>
+<span class="font-label-caps text-[10px] text-on-surface-variant/60 uppercase">Years Excellence</span>
+</div>
+<div class="text-center group">
+<span class="block font-headline-md text-3xl text-primary transition-transform group-hover:-translate-y-1">200+</span>
+<span class="font-label-caps text-[10px] text-on-surface-variant/60 uppercase">Founders Transformed</span>
+</div>
+<div class="text-center group">
+<span class="block font-headline-md text-3xl text-primary transition-transform group-hover:-translate-y-1">$2B+</span>
+<span class="font-label-caps text-[10px] text-on-surface-variant/60 uppercase">Market Impact</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- About Section -->
+<section class="py-section-gap" id="philosophy">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter items-center">
+<div class="md:col-span-5 reveal">
+<span class="font-label-caps text-label-caps text-secondary mb-6 block uppercase tracking-[0.2em]">The Pedigree</span>
+<h2 class="font-headline-lg text-headline-lg text-primary mb-10">Architecting Clarity <br/>in Complexity</h2>
+<div class="space-y-8 text-on-surface-variant font-body-lg leading-relaxed">
+<p>For over a decade, I have navigated the unique cross-currents of the Australian business landscape. My journey began not in a boardroom, but in the trenches of high-stakes operations where clarity is the only currency that matters.</p>
+<p>Aurelius was born from a singular realization: most executives don't lack intelligence; they lack the space to be truly strategic. We provide that space—an oasis of rigorous thought and unyielding accountability.</p>
+</div>
+<div class="mt-14">
+<a class="text-primary font-label-caps text-label-caps gold-underline pb-1 inline-block uppercase tracking-widest" href="#">Read the Full Story</a>
+</div>
+</div>
+<div class="md:col-span-6 md:ml-auto relative reveal" style="transition-delay: 200ms;">
+<div class="aspect-[4/5] bg-surface-container-high overflow-hidden rounded-sm group">
+<img alt="Professional executive portrait in high-end Sydney setting" class="w-full h-full object-cover grayscale transition-all duration-700 group-hover:grayscale-0 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAzfNy4BstdzBDIBLnFSrwzYkqnp4vip8XKoQm84aWPLJTpgS32Nei33bEnZQUPbidWv3R-_fIPGQ2ww-BYtpGx86FI7xE-23BZrO7aS3P3jM2wkiu06j3qxfML-xEczcY84kIuMCiByQPnYM5ZbBeDcuHOM4K3T8F4dxEuYN4mmwQBuGGE1Y9AhkbdiQ6AxE9nqTek3ekWgmHClpGa4XwrD_yVBJd9-IiILGP9WiN-UuhBF3O6Qnk1cIDizV48Rs64J214e2TGWQ"/>
+</div>
+<div class="hidden md:block absolute -bottom-16 -left-16 bg-white p-12 shadow-2xl max-w-sm border-l-4 border-secondary">
+<p class="font-quote text-2xl italic text-primary leading-snug">"Strategy is as much about deciding what not to do as it is about what to do."</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Services (Bento Grid) -->
+<section class="bg-surface-container-low py-section-gap" id="services">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="text-center mb-32 reveal">
+<span class="font-label-caps text-label-caps text-secondary mb-4 block uppercase tracking-widest">Our Offerings</span>
+<h2 class="font-headline-lg text-headline-lg text-primary">The Strategic Edge</h2>
+<p class="font-body-lg text-on-surface-variant max-w-2xl mx-auto mt-6">Bespoke advisory structures designed for the elite tier of Australian leadership.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8 reveal" style="transition-delay: 100ms;">
+<!-- Card 1 -->
+<div class="bento-card bg-white p-14 border border-outline/5 flex flex-col justify-between h-full shadow-sm">
+<div>
+<span class="material-symbols-outlined text-secondary text-5xl mb-10">diamond</span>
+<h3 class="font-headline-md text-3xl text-primary mb-6">1:1 Advisory</h3>
+<p class="text-on-surface-variant mb-12 font-body-md">An intimate, high-frequency partnership focused on navigating organizational politics and high-stakes decision making.</p>
+</div>
+<ul class="space-y-5 mb-12">
+<li class="flex items-center gap-4 text-label-caps text-[11px]"><span class="h-[1px] w-6 bg-secondary"></span> Monthly Strategy Offsites</li>
+<li class="flex items-center gap-4 text-label-caps text-[11px]"><span class="h-[1px] w-6 bg-secondary"></span> On-call Decision Support</li>
+</ul>
+</div>
+<!-- Card 2 (Featured) -->
+<div class="bento-card bg-primary p-14 flex flex-col justify-between h-full text-on-primary shadow-2xl relative overflow-hidden group">
+<div class="absolute top-0 right-0 p-8 opacity-10">
+<span class="material-symbols-outlined text-[120px]">trending_up</span>
+</div>
+<div class="relative z-10">
+<span class="material-symbols-outlined text-secondary-fixed text-5xl mb-10">trending_up</span>
+<h3 class="font-headline-md text-3xl mb-6">Growth Accelerator</h3>
+<p class="opacity-80 mb-12 font-body-md">Specifically for founders scaling from $10M to $100M. We focus on systemization, culture, and capital efficiency.</p>
+</div>
+<button class="magnetic-btn bg-secondary text-white w-full py-5 font-label-caps text-label-caps uppercase tracking-widest hover:brightness-110 transition-all">Apply Now</button>
+</div>
+<!-- Card 3 -->
+<div class="bento-card bg-white p-14 border border-outline/5 flex flex-col justify-between h-full shadow-sm">
+<div>
+<span class="material-symbols-outlined text-secondary text-5xl mb-10">groups</span>
+<h3 class="font-headline-md text-3xl text-primary mb-6">Mastermind</h3>
+<p class="text-on-surface-variant mb-12 font-body-md">Quarterly cohorts of non-competing executives solving shared challenges in a high-trust environment.</p>
+</div>
+<ul class="space-y-5 mb-12">
+<li class="flex items-center gap-4 text-label-caps text-[11px]"><span class="h-[1px] w-6 bg-secondary"></span> Peer-Led Accountability</li>
+<li class="flex items-center gap-4 text-label-caps text-[11px]"><span class="h-[1px] w-6 bg-secondary"></span> Exclusive Resource Library</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<!-- Transformation: The Aurelian Framework -->
+<section class="py-section-gap overflow-hidden bg-background" id="framework">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<div class="md:col-span-5 reveal">
+<span class="font-label-caps text-label-caps text-secondary mb-6 block uppercase tracking-widest">Process</span>
+<h2 class="font-headline-lg text-headline-lg text-primary mb-10">The Aurelian Framework</h2>
+<p class="text-on-surface-variant mb-12 font-body-lg">A rigorous three-step architecture to transition from reactive management to proactive stewardship.</p>
+<div class="hidden md:block relative">
+<div class="h-80 border-l-2 border-secondary/20 ml-6"></div>
+<div class="absolute top-0 left-6 h-1/3 border-l-2 border-secondary transition-all duration-1000" id="scroll-progress"></div>
+</div>
+</div>
+<div class="md:col-span-7 space-y-32">
+<!-- Step 1 -->
+<div class="flex gap-12 reveal" style="transition-delay: 200ms;">
+<span class="font-display-lg text-6xl text-secondary/10 leading-none font-bold">01</span>
+<div>
+<h4 class="font-headline-md text-3xl mb-6 text-primary">Strategic Audit</h4>
+<p class="font-body-lg text-on-surface-variant">A deep-dive assessment of current operations, leadership dynamics, and market positioning. We identify the "noise" preventing your growth.</p>
+</div>
+</div>
+<!-- Step 2 -->
+<div class="flex gap-12 reveal" style="transition-delay: 300ms;">
+<span class="font-display-lg text-6xl text-secondary/10 leading-none font-bold">02</span>
+<div>
+<h4 class="font-headline-md text-3xl mb-6 text-primary">Alignment Phase</h4>
+<p class="font-body-lg text-on-surface-variant">Synchronizing your vision with your team's execution capability. We strip away the non-essential to focus on high-leverage actions.</p>
+</div>
+</div>
+<!-- Step 3 -->
+<div class="flex gap-12 reveal" style="transition-delay: 400ms;">
+<span class="font-display-lg text-6xl text-secondary/10 leading-none font-bold">03</span>
+<div>
+<h4 class="font-headline-md text-3xl mb-6 text-primary">Aggressive Acceleration</h4>
+<p class="font-body-lg text-on-surface-variant">Measured execution of the strategic plan with constant feedback loops and performance benchmarking for sustained excellence.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Testimonials -->
+<section class="bg-surface py-section-gap border-y border-outline/5 relative overflow-hidden">
+<div class="absolute top-0 left-1/2 -translate-x-1/2 opacity-[0.03] pointer-events-none">
+<span class="material-symbols-outlined text-[400px]">format_quote</span>
+</div>
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop relative z-10">
+<div class="max-w-4xl mx-auto text-center reveal">
+<span class="material-symbols-outlined text-secondary text-6xl mb-12">format_quote</span>
+<blockquote class="font-quote text-quote md:text-4xl text-primary italic mb-16 leading-relaxed">
+                    "The clarity we gained in just three months with Aurelius allowed us to pivot our supply chain strategy, saving the firm millions and re-energizing our entire executive suite. This isn't coaching; it's elite tactical support."
+                </blockquote>
+<cite class="not-italic">
+<span class="block font-label-caps text-label-caps text-primary tracking-[0.25em] uppercase mb-2">Marcus Thorne</span>
+<span class="block font-body-md text-on-surface-variant opacity-70">CEO, Australian Logistics Global</span>
+</cite>
+</div>
+</div>
+</section>
+<!-- Lead Magnet: Editorial Layout -->
+<section class="py-section-gap bg-background overflow-hidden">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-0 items-stretch bg-surface-container-lowest shadow-2xl rounded-sm">
+<div class="md:col-span-7 p-12 md:p-24 reveal flex flex-col justify-center order-2 md:order-1">
+<span class="font-label-caps text-label-caps text-secondary mb-6 block uppercase tracking-widest">Complimentary Resource</span>
+<h2 class="font-headline-lg text-headline-lg text-primary mb-8">The Executive <br/>Growth Playbook</h2>
+<p class="text-on-surface-variant mb-12 font-body-lg max-w-lg">Get the internal strategy document we use to help ASX founders identify their top 3 growth bottlenecks in under 48 hours.</p>
+<form class="space-y-8 max-w-md">
+<div class="relative">
+<label class="font-label-caps text-[10px] text-on-surface-variant uppercase mb-3 block tracking-widest">Professional Email</label>
+<input class="w-full bg-transparent border-0 border-b border-outline/30 pb-4 px-0 focus:border-secondary focus:ring-0 transition-colors text-lg" placeholder="executive@company.com.au" type="email"/>
+</div>
+<button class="magnetic-btn bg-primary text-on-primary px-12 py-6 font-label-caps text-label-caps uppercase tracking-widest hover:bg-secondary transition-all w-full md:w-auto">Download Playbook</button>
+</form>
+</div>
+<div class="md:col-span-5 reveal relative overflow-hidden order-1 md:order-2" style="transition-delay: 200ms;">
+<div class="h-full min-h-[450px]">
+<img alt="Premium leather-bound journal and tablet with strategy charts" class="w-full h-full object-cover transition-transform duration-[8s] hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDrgPjaEmnNFaiNpIxBibNVY0TKDDZsGC9VqdvteaF1-dWsHvOdhRJPHr0CI6Wxm3CPmbp1umKo5oHm5TRXhBqKt3OtdzQH_KuKORbg4OS2FMstKGzATUpsc6cP4GSLnJdutFFTIxPIFvV3kfdP5sgZtt4s_8iWsFwXDXwgUzNydcLV0wp4flMQ3SMBlgvCVngxI4ZPufvoMVecLcBYuTkBkPLSHSN98OG7BYheXdQ4_XWzWQHlyikbQXU1BjEUhAGnHb1ulaZiRA"/>
+</div>
+<div class="absolute inset-0 bg-primary/5"></div>
+</div>
+</div>
+</div>
+</section>
+<!-- FAQ Section -->
+<section class="bg-surface-container py-section-gap">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<div class="md:col-span-4 reveal">
+<span class="font-label-caps text-label-caps text-secondary mb-6 block uppercase tracking-widest">Inquiries</span>
+<h2 class="font-headline-md text-headline-md text-primary sticky top-40">Critical <br/>Questions</h2>
+</div>
+<div class="md:col-span-8 space-y-16 reveal" style="transition-delay: 200ms;">
+<div class="group">
+<h4 class="font-body-lg font-semibold text-primary mb-6 flex items-center gap-6">
+<span class="h-[1px] w-10 bg-secondary transition-all group-hover:w-16"></span>
+                            How do you measure ROI for executive coaching?
+                        </h4>
+<p class="text-on-surface-variant ml-16 leading-relaxed">We define hard KPIs at the start of every engagement—whether that’s EBIDTA growth, reduced turnover at the senior level, or successful market entry. We track these quarterly with rigorous reporting.</p>
+</div>
+<div class="group">
+<h4 class="font-body-lg font-semibold text-primary mb-6 flex items-center gap-6">
+<span class="h-[1px] w-10 bg-secondary transition-all group-hover:w-16"></span>
+                            What is the minimum time commitment?
+                        </h4>
+<p class="text-on-surface-variant ml-16 leading-relaxed">Strategic transformation isn't an overnight fix. Our core engagements start at 6 months to ensure we move beyond tactical band-aids into sustainable systemic change that lasts for decades.</p>
+</div>
+<div class="group">
+<h4 class="font-body-lg font-semibold text-primary mb-6 flex items-center gap-6">
+<span class="h-[1px] w-10 bg-secondary transition-all group-hover:w-16"></span>
+                            Is my data and strategy protected?
+                        </h4>
+<p class="text-on-surface-variant ml-16 leading-relaxed">Absolute confidentiality is our baseline. All engagements are covered by comprehensive NDAs and we utilize secure, encrypted channels for all strategic communications and document sharing.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Final CTA -->
+<section class="relative py-48 flex items-center bg-primary text-on-primary overflow-hidden">
+<div class="absolute inset-0 z-0 opacity-30">
+<img alt="High-end executive meeting room at sunset" class="w-full h-full object-cover grayscale" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBg2YN-8xpA3QoWo_aiA28Mq9DUQL0Z0lCFjbovxR1JalieBK8TUeO9-wvFd1_GxObH7ahmJO9mQHKsA5-WGkCEGaTzfsKmZFPEws9sVN1Vv4vk7YO03RE78c7nRC7YuECNrN9hzWo5fuMdzLI690aPb45MSNl8_6b6bPWQp1hAZaKAC6jR1h6oNhYoPJWdK-3LeNgwU-W_Yuv8oIbWic3rM2g2ibW8cSVUJu-DHxDRO4E6CYiKe9iSn0NgOmqEkqefSYAGesalww"/>
+</div>
+<div class="relative z-10 max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop text-center reveal">
+<h2 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg mb-10 leading-tight">The Next Era of Your <br/><span class="italic font-normal text-secondary">Legacy</span> Starts Now.</h2>
+<p class="font-body-lg text-surface-variant max-w-2xl mx-auto mb-16 opacity-80">We only take on four new advisory clients per quarter to ensure uncompromising depth of service.</p>
+<button class="magnetic-btn bg-secondary text-white px-16 py-7 font-label-caps text-label-caps uppercase tracking-[0.2em] hover:brightness-110 transition-all active:scale-95 shadow-2xl">Inquire About Availability</button>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-lowest w-full pt-section-gap pb-12 border-t border-outline/10">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter mb-24">
+<div class="md:col-span-4">
+<span class="font-headline-md text-3xl font-bold text-primary block mb-10 tracking-tighter">AURELIUS</span>
+<p class="text-on-surface-variant font-body-md opacity-80 mb-10 max-w-xs leading-relaxed">Bespoke strategic advisory for the architects of Australia's future. Building legacy through clarity.</p>
+<div class="flex gap-6">
+<a class="text-primary hover:text-secondary transition-colors" href="#"><span class="material-symbols-outlined">share</span></a>
+<a class="text-primary hover:text-secondary transition-colors" href="#"><span class="material-symbols-outlined">mail</span></a>
+</div>
+</div>
+<div class="md:col-span-2 md:offset-1">
+<span class="font-label-caps text-[11px] text-primary block mb-8 uppercase tracking-[0.2em]">Navigation</span>
+<ul class="space-y-6">
+<li><a class="font-label-caps text-[11px] text-on-surface-variant hover:text-secondary transition-colors" href="#">Home</a></li>
+<li><a class="font-label-caps text-[11px] text-on-surface-variant hover:text-secondary transition-colors" href="#philosophy">Philosophy</a></li>
+<li><a class="font-label-caps text-[11px] text-on-surface-variant hover:text-secondary transition-colors" href="#services">Services</a></li>
+<li><a class="font-label-caps text-[11px] text-on-surface-variant hover:text-secondary transition-colors" href="#framework">Framework</a></li>
+</ul>
+</div>
+<div class="md:col-span-2">
+<span class="font-label-caps text-[11px] text-primary block mb-8 uppercase tracking-[0.2em]">Resources</span>
+<ul class="space-y-6">
+<li><a class="font-label-caps text-[11px] text-on-surface-variant hover:text-secondary transition-colors" href="#">Privacy Policy</a></li>
+<li><a class="font-label-caps text-[11px] text-on-surface-variant hover:text-secondary transition-colors" href="#">Terms of Engagement</a></li>
+<li><a class="font-label-caps text-[11px] text-on-surface-variant hover:text-secondary transition-colors" href="#">Executive Portal</a></li>
+</ul>
+</div>
+<div class="md:col-span-3 text-left md:text-right">
+<span class="font-label-caps text-[11px] text-primary block mb-8 uppercase tracking-[0.2em]">Connect</span>
+<p class="text-on-surface-variant mb-6 text-sm">Headquarters: Sydney, Australia</p>
+<a class="font-headline-md text-2xl text-primary hover:text-secondary transition-colors block mb-12 border-b border-outline/10 pb-4 inline-block ml-auto" href="mailto:clarity@aurelius.coach">clarity@aurelius.coach</a>
+</div>
+</div>
+<div class="pt-12 border-t border-outline/5 flex flex-col md:row justify-between items-center gap-6">
+<p class="font-label-caps text-[10px] text-on-surface-variant/50 uppercase tracking-widest">© 2024 Aurelius Executive Coaching. All rights reserved.</p>
+<p class="font-label-caps text-[10px] text-on-surface-variant/50 uppercase tracking-widest">Designed for authority &amp; clarity.</p>
+</div>
+</div>
+</footer>
+<script>
+    // Simple Intersection Observer for Reveal Animations
+    const observerOptions = {
+        threshold: 0.1,
+        rootMargin: '0px 0px -80px 0px'
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('active');
+            }
+        });
+    }, observerOptions);
+
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+    // Navigation and Scroll Effects
+    const nav = document.getElementById('main-nav');
+    const navInner = document.getElementById('nav-inner');
+    const scrollProgress = document.getElementById('scroll-progress');
+
+    window.addEventListener('scroll', () => {
+        // Nav style change
+        if (window.scrollY > 100) {
+            nav.classList.remove('bg-transparent');
+            nav.classList.add('bg-surface/95', 'backdrop-blur-lg', 'shadow-xl');
+            navInner.classList.remove('py-8');
+            navInner.classList.add('py-4');
+        } else {
+            nav.classList.add('bg-transparent');
+            nav.classList.remove('bg-surface/95', 'backdrop-blur-lg', 'shadow-xl');
+            navInner.classList.add('py-8');
+            navInner.classList.remove('py-4');
+        }
+
+        // Framework section line progress
+        const frameworkSection = document.getElementById('framework');
+        if(frameworkSection) {
+            const rect = frameworkSection.getBoundingClientRect();
+            const winHeight = window.innerHeight;
+            if(rect.top < winHeight && rect.bottom > 0) {
+                const scrolled = (winHeight - rect.top) / (winHeight + rect.height);
+                if(scrollProgress) {
+                    scrollProgress.style.height = `${Math.min(100, Math.max(0, scrolled * 150))}%`;
+                }
+            }
+        }
+    });
+
+    // Magnetic Button Effect (Subtle)
+    document.querySelectorAll('.magnetic-btn').forEach(btn => {
+        btn.addEventListener('mousemove', (e) => {
+            const rect = btn.getBoundingClientRect();
+            const x = e.clientX - rect.left - rect.width / 2;
+            const y = e.clientY - rect.top - rect.height / 2;
+            btn.style.transform = `translate(${x * 0.15}px, ${y * 0.15}px) translateY(-4px)`;
+        });
+        btn.addEventListener('mouseleave', () => {
+            btn.style.transform = `translate(0, 0)`;
+        });
+    });
+</script>
+</body></html>
